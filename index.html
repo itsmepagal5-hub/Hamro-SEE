@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Hamro SEE - Mobile Study Companion</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#091426" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Hamro SEE" />
+    <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/aida-public/AB6AXuBJQUu7QDPZV5YRhFA3nz4fT4o_N6cNBHXWOxANA_q7OFq5r0N8fgjGAJtIjXTdqxhpv8p3UTVplRpBAF4IJ_x_yEUtmnZWWJHcjtYzAzDW0JE7szumFqTQ8VadLg7MHHVz63X8COu8Qoy82SJNbjof6GWD-nCy8xng1odrnPhFicg8yR9tOL34tANlSn1GvHehUBevUOPWFsIw8t1ey1v5Rzpp6Nm6vMW_0QogqToGSFPfSwc_YKix-qu64M3km8b5U94cK9BlPd8" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((reg) => console.log('Service Worker registered successfully:', reg.scope))
+            .catch((err) => console.error('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,6 @@
+{
+  "name": "Hamro SEE",
+  "description": "A high-fidelity mobile study companion for Nepal's 10th-grade students preparing for the SEE (Secondary Education Examination).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+{
+  "short_name": "Hamro SEE",
+  "name": "Hamro SEE Mobile Study Companion",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBJQUu7QDPZV5YRhFA3nz4fT4o_N6cNBHXWOxANA_q7OFq5r0N8fgjGAJtIjXTdqxhpv8p3UTVplRpBAF4IJ_x_yEUtmnZWWJHcjtYzAzDW0JE7szumFqTQ8VadLg7MHHVz63X8COu8Qoy82SJNbjof6GWD-nCy8xng1odrnPhFicg8yR9tOL34tANlSn1GvHehUBevUOPWFsIw8t1ey1v5Rzpp6Nm6vMW_0QogqToGSFPfSwc_YKix-qu64M3km8b5U94cK9BlPd8",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBJQUu7QDPZV5YRhFA3nz4fT4o_N6cNBHXWOxANA_q7OFq5r0N8fgjGAJtIjXTdqxhpv8p3UTVplRpBAF4IJ_x_yEUtmnZWWJHcjtYzAzDW0JE7szumFqTQ8VadLg7MHHVz63X8COu8Qoy82SJNbjof6GWD-nCy8xng1odrnPhFicg8yR9tOL34tANlSn1GvHehUBevUOPWFsIw8t1ey1v5Rzpp6Nm6vMW_0QogqToGSFPfSwc_YKix-qu64M3km8b5U94cK9BlPd8",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8f9ff",
+  "theme_color": "#091426",
+  "display": "standalone",
+  "orientation": "portrait"
+}
